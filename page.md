@@ -1,3 +1,5 @@
-# Example Markdown File
+# Example Bakery homepage
 
-And example Markdown file for demonstration purposes
+And example home page
+
+Add more text to this home page
